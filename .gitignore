@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 编译产物
+*.o
+*.d
+*.axf
+*.hex
+*.bin
+*.map
+*.lib
+*.a
+Objects/
+Listings/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# 数据/压缩包
+*.7z
+*.rar
+*.zip
+*.pt
+*.pth
+*.tflite
+*.mp4
+
+# 系统
+.DS_Store
+Thumbs.db
